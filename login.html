@@ -14,18 +14,82 @@
     html, body {
       width: 100%;
       height: 100%;
-      background-color: #131c36;
+      background-color: #161b26;
+      color: #cbd5e1;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      flex-direction: column;
     }
 
     .topbar {
       width: 100%;
-      height: 64px;
-      background-color: #1a2542;
-      border-bottom: 1px solid #263354;
+      height: 60px;
+      background-color: #1c2230;
+      border-bottom: 1px solid #262e40;
+      flex-shrink: 0;
+    }
+
+    .layout {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      width: 240px;
+      background-color: #191f2c;
+      border-right: 1px solid #262e40;
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      padding: 10px 14px;
+      background-color: #232b3d;
+      color: #e2e8f0;
+      border: 1px solid #2e384f;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s;
+      text-align: left;
+    }
+
+    .nav-btn:hover {
+      background-color: #2a3449;
+      border-color: #3a4663;
+    }
+
+    .nav-btn svg {
+      width: 18px;
+      height: 18px;
+      stroke: #94a3b8;
+    }
+
+    .main {
+      flex: 1;
     }
   </style>
 </head>
 <body>
   <header class="topbar"></header>
+  <div class="layout">
+    <aside class="sidebar">
+      <button class="nav-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 11l3 3L22 4"></path>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+        </svg>
+        Tasks
+      </button>
+    </aside>
+    <main class="main"></main>
+  </div>
 </body>
 </html>
